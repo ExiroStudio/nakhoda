@@ -1,0 +1,11 @@
+.git
+.github
+bin
+.env
+.env.*
+test.json
+frontend/node_modules
+frontend/dist
+frontend/.vscode
+Dockerfile
+.dockerignore
